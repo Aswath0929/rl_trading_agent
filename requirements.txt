@@ -1,0 +1,7 @@
+gymnasium>=0.29
+stable-baselines3[extra]>=2.3
+yfinance>=0.2
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+torch>=2.2          # GPU support via CUDA — install separately if needed
